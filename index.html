@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>Super Runner</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="stage">
+    <canvas id="game"></canvas>
+
+    <header class="hud">
+      <div class="hud-left">
+        <div class="badge coin-badge">COINS <span id="coins">0</span></div>
+        <div class="badge world-badge">STAGE <span id="stage">1</span></div>
+      </div>
+      <div class="hud-right">
+        <div class="badge">HI <span id="hi">00000</span></div>
+        <div class="badge"><span id="score">00000</span></div>
+        <button class="hud-btn" id="soundBtn" type="button">SFX: ON</button>
+        <button class="hud-btn" id="fsBtn" type="button">FULLSCREEN</button>
+      </div>
+    </header>
+
+    <div class="touch-controls" aria-hidden="true">
+      <button class="touch-btn" id="duckBtn" type="button">DUCK</button>
+      <button class="touch-btn" id="jumpBtn" type="button">JUMP</button>
+    </div>
+
+    <div class="overlay" id="overlay">
+      <div class="panel">
+        <div class="title" id="overlayTitle">SUPER RUNNER</div>
+        <div class="sub" id="overlaySub">Space / W / Up to Jump &bull; S / Down to Duck &bull; Stomp foes &amp; hit ? blocks</div>
+        <button class="play-btn" id="playBtn" type="button">START RUN</button>
+      </div>
+    </div>
+  </main>
+  <script src="game.js"></script>
+</body>
+</html>
